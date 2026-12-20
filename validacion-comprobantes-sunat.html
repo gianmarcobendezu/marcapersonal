@@ -29,6 +29,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/service.css">
+<link rel="stylesheet" href="/assets/demo-sunat.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -226,6 +227,22 @@
   <div class="reveal" style="max-width:820px;margin:0 auto;display:grid;gap:14px;line-height:1.75;color:var(--text-dim,#c9c9d1)"><p><strong>La consulta masiva oficial de SUNAT admite hasta 100 registros por archivo.</strong> Si tu estudio o tu empresa maneja cientos de comprobantes al mes, validarlos en lotes consume horas. Aquí cargas tu Excel completo y recibes el resultado de cada línea en un reporte.</p><p>El SIRE es el Sistema Integrado de Registros Electrónicos de SUNAT. Incluye el Registro de Ventas e Ingresos (RVIE) y el Registro de Compras (RCE). Para muchas empresas, cruzar esa información con su propia contabilidad sigue siendo un trabajo manual y repetitivo.</p><p>Construyo automatizaciones que descargan los registros del SIRE, los validan contra tus propios datos y generan un reporte con lo que coincide y lo que necesita revisión. Así el equipo contable dedica su tiempo a corregir excepciones, no a comparar filas.</p><p>Es un trabajo que ya he implementado en producción. Las credenciales y el acceso se manejan con cuidado y siguiendo los términos de uso de SUNAT.</p></div>
 </section>
 
+<!-- DEMOSTRACIÓN (datos ficticios) -->
+<section id="demo" class="section-base sec-b" data-bg="/img/fondo-servicios.webp" aria-labelledby="t-demo">
+  <div class="sec-head reveal"><div class="section-label">// demostración</div>
+    <h2 class="section-title" id="t-demo">Pruébalo con <em>datos de ejemplo</em></h2>
+    <p class="section-sub">Compara un Excel de compras con los registros del SIRE y mira qué comprobantes necesitan revisión.</p></div>
+  <noscript><p class="section-sub" style="text-align:center">Activa JavaScript en tu navegador para usar la demostración.</p></noscript>
+  <div class="vs" id="vs" hidden>
+    <div class="vs-aviso"><strong>Demostración con datos ficticios.</strong> No se conecta a SUNAT y no necesitas ingresar RUC ni claves.</div>
+    <div class="vs-barra"><p class="vs-estado" role="status"></p><button type="button" class="btn btn-primary vs-ir">Validar</button></div>
+    <div class="vs-filtros" role="group" aria-label="Filtrar resultados" hidden></div>
+    <table><thead><tr><th scope="col">Comprobante</th><th scope="col">Proveedor</th><th scope="col">Fecha</th><th scope="col" class="vs-n">Total</th><th scope="col">Resultado</th></tr></thead><tbody></tbody></table>
+    <div class="vs-fin" hidden><p>¿Te serviría con tus propios comprobantes? Cuéntame cuántos revisas al mes.</p>
+      <div class="vs-acc"><button type="button" class="btn vs-csv">Descargar reporte</button><a class="btn btn-primary" href="https://wa.me/51920006469?text=Hola%20Gianmarco%2C%20prob%C3%A9%20la%20demo%20del%20validador%20SUNAT%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener">Hablar por WhatsApp</a></div></div>
+  </div>
+</section>
+
 <!-- QUÉ INCLUYE -->
 <section id="incluye" class="section-base sec-d" data-bg="/img/fondo-problemas.webp" aria-labelledby="t-inc">
   <div class="sec-head reveal"><div class="section-label">// qué incluye</div>
@@ -314,5 +331,6 @@
 <script src="assets/service.js" defer></script>
 <script src="/assets/dg-nudge.js" defer></script>
 <script src="/assets/menu.js" defer></script>
+<script src="/assets/demo-sunat.js" defer></script>
 </body>
 </html>
