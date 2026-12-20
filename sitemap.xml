@@ -67,7 +67,7 @@
   </url>
   <url>
     <loc>https://gianmarcobendezu.com/extraccion-automatica-de-datos.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://gianmarcobendezu.com/img/problema-1.webp</image:loc></image:image>
@@ -123,7 +123,7 @@
   </url>
   <url>
     <loc>https://gianmarcobendezu.com/modulos.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -156,5 +156,11 @@
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gianmarcobendezu.com/generador-utm/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
