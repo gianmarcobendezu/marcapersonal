@@ -1307,7 +1307,7 @@ footer{flex-wrap:wrap}
         </div>
         <div class="pf-row pf-g">
           <div><label class="pf-l" for="f-wa">WhatsApp</label><input id="f-wa" type="tel" name="whatsapp" class="form-input" placeholder="+51 999 999 999" autocomplete="tel" required></div>
-          <div><label class="pf-l" for="f-email">Correo</label><input id="f-email" type="email" name="email" class="form-input" placeholder="tucorreo@empresa.com" autocomplete="email" required></div>
+          <div><label class="pf-l" for="f-email">Correo <small>(opcional)</small></label><input id="f-email" type="email" name="email" class="form-input" placeholder="tucorreo@empresa.com" autocomplete="email"></div>
         </div>
         <div class="pf-g"><label class="pf-l" for="f-desc">¿Qué te gustaría resolver? <small>(opcional)</small></label><textarea id="f-desc" name="descripcion" class="form-input" placeholder="Por ejemplo: copiamos reservas del correo al Excel todos los días…" rows="3"></textarea></div>
         <div class="pf-g"><span class="pf-l" id="l-pres">Presupuesto aproximado <small>(opcional)</small></span><div class="pf-chips" role="radiogroup" aria-labelledby="l-pres"><label class="pf-chip"><input type="radio" name="presupuesto" value="$842-$2,574"><span>$842 – $2,574</span></label><label class="pf-chip"><input type="radio" name="presupuesto" value="$2,574-$3,575"><span>$2,574 – $3,575</span></label><label class="pf-chip"><input type="radio" name="presupuesto" value="$3,575+"><span>$3,575+</span></label><label class="pf-chip"><input type="radio" name="presupuesto" value="Necesito orientación"><span>Prefiero conversarlo</span></label></div></div>
@@ -1874,7 +1874,7 @@ window.Sistek=(function(){
 
 👤 *Nombre:* ${d.nombre}
 🏢 *Empresa:* ${d.empresa}
-📧 *Email:* ${d.email}
+📧 *Email:* ${d.email||'No indicado'}
 📱 *WhatsApp:* ${d.whatsapp}
 
 🎯 *Servicio:* ${d.servicio}
