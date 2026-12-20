@@ -1807,7 +1807,7 @@ window.Sistek=(function(){
     if(!CFG.LEAD_WEBHOOK)return;
     const flat={};Object.entries(A).forEach(([k,v])=>{if(v)flat[k]=v});
     const body=new URLSearchParams(Object.assign({},d,flat,{origen,fuente:source(),pagina:location.href,fecha:new Date().toISOString()}));
-    try{fetch(CFG.LEAD_WEBHOOK,{method:'POST',body,mode:'no-cors',keepalive:true})}catch(e){}
+    try{fetch(CFG.LEAD_WEBHOOK,{method:'POST',body,mode:'no-cors',keepalive:true}).catch(()=>{})}catch(e){}
   }
 
   // Secciones clave vistas (mide en qué punto se cae la gente)
