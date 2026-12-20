@@ -13,7 +13,7 @@
   +'.dgn a.go:hover{background:#0A6ED1}'
   +'.dgn button{position:absolute;top:8px;right:8px;width:26px;height:26px;border:0;border-radius:50%;background:transparent;color:#8b97b3;font-size:18px;line-height:1;cursor:pointer}'
   +'.dgn button:hover{color:#fff;background:rgba(255,255,255,.08)}'
-  +'@media(max-width:640px){.dgn{left:12px;bottom:14px}}'
+  +'@media(max-width:640px){.dgn{left:12px;bottom:14px}.dgn-visto .wa-bubble{display:none}}'
   +'@media(prefers-reduced-motion:reduce){.dgn{transition:none}}';
   document.head.appendChild(st);
   var shown=false;
@@ -24,6 +24,8 @@
     var d=document.createElement('div');d.className='dgn';d.setAttribute('role','complementary');d.setAttribute('aria-label','Diagnóstico tecnológico gratis');
     d.innerHTML='<small>Gratis · 2 minutos</small><strong>¿Cómo está la tecnología de tu negocio?</strong>6 preguntas cortas y recibes un resultado con por dónde empezar.<br><a class="go" href="/diagnostico-tecnologico-empresa.html">Hacer el diagnóstico →</a><button type="button" aria-label="Cerrar">×</button>';
     document.body.appendChild(d);
+    /* En celular no caben los dos avisos: se oculta la burbuja de WhatsApp (el botón verde sigue). */
+    document.documentElement.classList.add('dgn-visto');
     requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('on')})});
     ev('diagnostico_aviso_visto');
     d.querySelector('a.go').addEventListener('click',function(){ev('diagnostico_aviso_click')});
