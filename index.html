@@ -1299,6 +1299,7 @@ footer{flex-wrap:wrap}
 
     <div class="pf-card">
       <form id="leadForm" novalidate>
+        <div style="position:absolute;left:-9999px" aria-hidden="true"><label>No llenar<input type="text" name="web_alt" tabindex="-1" autocomplete="off"></label></div>
         <div class="pf-g"><span class="pf-l" id="l-serv">¿Qué quieres automatizar?</span><div class="pf-chips" role="radiogroup" aria-labelledby="l-serv"><label class="pf-chip"><input type="radio" name="servicio" value="Bot WhatsApp/IA" required><span>Chatbot / asistente IA</span></label><label class="pf-chip"><input type="radio" name="servicio" value="Automatización de procesos"><span>Procesos repetitivos</span></label><label class="pf-chip"><input type="radio" name="servicio" value="Integración de sistemas"><span>Conectar sistemas</span></label><label class="pf-chip"><input type="radio" name="servicio" value="Reportes/Dashboards"><span>Reportes y dashboards</span></label><label class="pf-chip"><input type="radio" name="servicio" value="Extracción de datos"><span>Leer facturas y PDFs</span></label><label class="pf-chip"><input type="radio" name="servicio" value="Otro"><span>No estoy seguro</span></label></div></div>
         <div class="pf-row pf-g">
           <div><label class="pf-l" for="f-nombre">Nombre</label><input id="f-nombre" type="text" name="nombre" class="form-input" placeholder="Tu nombre" autocomplete="name" required></div>
@@ -1723,7 +1724,7 @@ window.Sistek=(function(){
   const CFG={
     GA4_ID:'G-5DHXEDY1LT',          // Google Analytics 4, ej: 'G-XXXXXXXXXX'
     META_PIXEL_ID:'',   // Meta Pixel (si harás anuncios en Facebook/Instagram)
-    LEAD_WEBHOOK:'',    // URL de un Webhook (n8n / Make / Apps Script) que guarda cada lead
+    LEAD_WEBHOOK:'https://n8n.sistekperu.com/webhook/solicitud-web-d693fecc79',    // URL de un Webhook (n8n / Make / Apps Script) que guarda cada lead
     APPEND_ORIGIN:true  // agrega "(Origen: ...)" al mensaje de WhatsApp para saber de dónde viene
   };
   // ▲▲ ─────────────────────────────────────── ▲▲
@@ -1884,7 +1885,7 @@ ${d.descripcion}
 ━━━━━━━━━━━━━━━━━━
 _Enviado desde gianmarcobendezu.com_${Sistek.originLine('formulario')}`;
 
-    Sistek.lead(d,'formulario');
+    Sistek.lead({...d,web_alt:form.web_alt.value},'formulario');
     const btn=$('.btn-submit',form);btn.classList.add('loading');btn.disabled=true;
     setTimeout(()=>{
       window.open(`https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`,'_blank');
