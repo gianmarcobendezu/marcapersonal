@@ -1,0 +1,97 @@
+/* Guías SUNAT: solo blanco y azul #055DB6, sin emojis. Se carga después de service.css. */
+body.guia{--blue2:#055DB6;--neon:#055DB6;--text:#94a3b8}
+body.guia .sec-a,body.guia .sec-b,body.guia .sec-c,body.guia .sec-d{--t1:rgba(2,10,28,.80);--t2:rgba(0,2,10,.95)}
+body.guia .sec-c{--t1:rgba(0,0,0,.92);--t2:rgba(0,0,0,.96)}
+body.guia .section-label{color:#cbd5e1;display:inline-flex;align-items:center;gap:.7rem}
+body.guia .section-label::before{content:'';width:22px;height:2px;background:#055DB6}
+body.guia .st-grid::after{background:#055DB6;box-shadow:none}
+body.guia .rel-card:hover,body.guia .ft-card:hover{border-color:#055DB6;box-shadow:none}
+body.guia .custom-cursor.hover{border-color:#055DB6;background:rgba(5,93,182,.12)}
+body.guia .cta-band .ttl em,body.guia .band h2 em{background:none;-webkit-text-fill-color:#fff;color:#fff;text-decoration:underline;text-decoration-color:#055DB6;text-decoration-thickness:3px;text-underline-offset:6px}
+body.guia .faq-item[open]{border-color:#055DB6}
+
+/* Texto largo */
+.gx{max-width:780px;margin:0 auto;color:#cbd5e1;font-size:1rem;line-height:1.8}
+.gx :where(p,ul,ol,div){margin:0}
+.gx>*+*{margin-top:1.1rem}
+.gx h3{margin:2.2rem 0 .2rem;font-size:1.12rem;color:#fff;line-height:1.35}
+.gx strong{color:#fff}
+.gx a{color:#fff;text-decoration:underline;text-decoration-color:#055DB6;text-decoration-thickness:2px;text-underline-offset:3px}
+.gx a:hover{text-decoration-color:#fff}
+.gx ul{padding-left:1.2rem}
+.gx ul li{margin:.35rem 0}
+.gx ul li::marker{color:#055DB6}
+.gx .ruta{color:#fff;font-weight:600}
+
+/* Pasos numerados */
+.pasos{list-style:none;margin:0;padding:0;counter-reset:p;display:grid;gap:.75rem}
+.pasos li{counter-increment:p;position:relative;padding:1rem 1.1rem 1rem 3.6rem;border:1px solid rgba(255,255,255,.12);border-radius:12px;background:rgba(5,8,22,.6)}
+.pasos li::before{content:counter(p);position:absolute;left:1rem;top:.95rem;width:1.75rem;height:1.75rem;border-radius:50%;background:#055DB6;color:#fff;font-weight:700;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+
+/* Nota */
+.nota{padding:1rem 1.2rem;border-left:3px solid #055DB6;background:rgba(5,93,182,.10);border-radius:0 10px 10px 0;font-size:.92rem;color:#e2e8f0}
+.nota p+p{margin-top:.5rem}
+
+/* Tablas */
+.tabla-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(5,8,22,.7)}
+.tabla{width:100%;border-collapse:collapse;font-size:.88rem;line-height:1.5}
+.tabla caption{caption-side:top;text-align:left;padding:.9rem 1rem .3rem;font-size:.78rem;color:#94a3b8}
+.tabla th,.tabla td{padding:.7rem 1rem;text-align:left;border-bottom:1px solid rgba(255,255,255,.08);vertical-align:top}
+.tabla thead th{color:#fff;font-weight:700;border-bottom-color:rgba(5,93,182,.7);white-space:nowrap}
+.tabla tbody th{color:#fff;font-weight:600}
+.tabla tr:last-child td,.tabla tr:last-child th{border-bottom:0}
+.tabla .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tabla .rev{color:#fff;font-weight:700}
+.tabla .rev::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:#055DB6;margin-right:.45rem;vertical-align:1px}
+.tabla .ok{color:#94a3b8}
+
+/* Tarjetas de texto (sin iconos) */
+.gcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1rem;max-width:1000px;margin:0 auto}
+.gcard{padding:1.5rem;border-radius:14px;background:rgba(5,8,22,.74);border:1px solid rgba(255,255,255,.14);border-top:2px solid #055DB6}
+.gcard h3{margin:0 0 .5rem;font-size:1.02rem;color:#fff;line-height:1.35}
+.gcard p{margin:0;font-size:.88rem;line-height:1.7;color:#94a3b8}
+.gcard p+p{margin-top:.6rem}
+.gcard .cuando{color:#cbd5e1}
+
+/* Bloque destacado de servicio */
+.destacado{max-width:1000px;margin:2.5rem auto 0;padding:1.8rem;border-radius:16px;border:1px solid #055DB6;background:linear-gradient(135deg,rgba(5,93,182,.22),rgba(5,8,22,.85));display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.destacado div{flex:1 1 380px}
+.destacado small{display:block;font-family:'Space Mono',monospace;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:#cbd5e1;margin-bottom:.5rem}
+.destacado h3{margin:0 0 .4rem;font-size:1.25rem;color:#fff}
+.destacado p{margin:0;color:#cbd5e1;font-size:.92rem;line-height:1.65}
+
+/* Panel del hero (ejemplo ficticio) */
+.panel{border-radius:18px;background:rgba(5,8,22,.82);border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden;font-size:.84rem}
+.panel-top{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 1.1rem;border-bottom:1px solid rgba(255,255,255,.1);color:#fff;font-weight:700}
+.panel-top span{font-weight:400;color:#94a3b8;font-size:.75rem}
+.panel ul{list-style:none;margin:0;padding:0}
+.panel li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.2fr);gap:.8rem;padding:.75rem 1.1rem;border-bottom:1px solid rgba(255,255,255,.07);color:#cbd5e1;align-items:center}
+.panel li:last-child{border-bottom:0}
+.panel li b{color:#fff;font-weight:600;overflow-wrap:anywhere}
+.panel .st{font-size:.78rem}
+.panel .st.rev{color:#fff;font-weight:700}
+.panel .st.rev::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#055DB6;margin-right:.4rem;vertical-align:1px}
+.panel-pie{padding:.7rem 1.1rem;font-size:.72rem;color:#94a3b8;border-top:1px solid rgba(255,255,255,.1)}
+.vistas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.08)}
+.vistas div{background:rgba(5,8,22,.95);padding:1.1rem}
+.vistas small{display:block;color:#94a3b8;font-size:.74rem;margin-bottom:.25rem}
+.vistas strong{font-size:1.6rem;color:#fff;font-variant-numeric:tabular-nums}
+.vistas strong.p{font-size:1rem;font-weight:600;color:#cbd5e1}
+.vistas div.act{box-shadow:inset 3px 0 0 #055DB6}
+
+/* Fuentes */
+.fuentes{max-width:780px;margin:2.5rem auto 0;font-size:.82rem;color:#94a3b8;line-height:1.7}
+.fuentes a{color:#cbd5e1}
+
+/* Icono de línea para "También te puede interesar" */
+.rel-card .ri svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+@media(max-width:640px){
+  .gx{font-size:.95rem}
+  .pasos li{padding-left:3.2rem}
+  .panel li{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:.25rem}
+  .panel li .st{grid-column:1 / -1}
+  .destacado{padding:1.4rem}
+  .tabla{font-size:.8rem}
+  .tabla th,.tabla td{padding:.6rem .7rem}
+}
